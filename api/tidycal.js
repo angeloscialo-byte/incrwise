@@ -14,7 +14,7 @@ export default async function handler(req, res) {
     const eventData = {
       data: [
         {
-          event_name: 'Schedule',
+          event_name: 'Lead',
           event_time: Math.floor(Date.now() / 1000),
           action_source: 'website',
           user_data: {
